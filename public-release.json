@@ -1,0 +1,60 @@
+{
+  "tag": "v2026.9.42",
+  "version": "2026.9.42",
+  "versionScheme": "year.month.monthly-update",
+  "previousTag": "v2026.9.41",
+  "rollbackTag": "v2026.9.41",
+  "releaseClass": "community-pilot",
+  "artifactProvenanceClass": "github-actions-composite",
+  "supportedTargets": [
+    "windows-x64",
+    "macos-arm64",
+    "linux-x64"
+  ],
+  "updateFeedEnabled": true,
+  "windowsX64": {
+    "filename": "AIforBoss-2026.9.42-win-x64.exe",
+    "size": 441001561,
+    "sha256": "3163a7b3344edfb9ac8e9134c5e72049352b7f4909d4b91bbe915b4b20bbe206",
+    "authenticode": "NotSigned"
+  },
+  "windowsInstallImages": [
+    "edge-warning-see-more-v25.jpg",
+    "edge-download-menu-keep-v25.jpg",
+    "edge-publisher-unknown-v25.jpg",
+    "edge-keep-anyway-v25.jpg"
+  ],
+  "downloadFiles": [
+    "AIforBoss-2026.9.42-win-x64.exe",
+    "AIforBoss-2026.9.42-mac-arm64.dmg",
+    "AIforBoss-2026.9.42-linux-x86_64.AppImage",
+    "AIforBoss-2026.9.42-linux-amd64.deb"
+  ],
+  "documentationFiles": [
+    "README.md",
+    "README.vi.md",
+    "docs/cai-dat-windows-bang-anh.md",
+    ".github/release-notes-vietnamese.md"
+  ],
+  "engine": {
+    "tag": "v0.23.2",
+    "commit": "ae2a81ccc00e9b7c06301523e5bb09608397149c"
+  },
+  "macosArm64": {
+    "filename": "AIforBoss-2026.9.42-mac-arm64.dmg",
+    "size": 453201796,
+    "sha256": "76d6fbab6e38574e704ed2bd937bb1be810e52fcb67a3ee44585997a3c080698",
+    "codesign": "AdHoc",
+    "minimumSystemVersion": "12.0"
+  },
+  "linuxX64": {
+    "filename": "AIforBoss-2026.9.42-linux-x86_64.AppImage",
+    "size": 460017865,
+    "sha256": "09ae114da5bb80ea50fa225c340f935593c3eae396490279ccbe4270915c8d93",
+    "deb": {
+      "filename": "AIforBoss-2026.9.42-linux-amd64.deb",
+      "size": 370840200,
+      "sha256": "0f3c6bcd44bcf569b4255b09d3e55e66009f9ff5363fd2d195b8b461fee30b37"
+    }
+  }
+}
